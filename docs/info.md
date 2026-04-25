@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+el proyecto es un ciercuito
 
 ## How to test
 
-Explain how to use your project
+se prueba por la pagina como un simulador
 
 ## External hardware
 
